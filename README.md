@@ -23,7 +23,7 @@ These resources are useful for students preparing for CCNA, CCNP, CCIE certifica
 
 ## Learn More About Networking
 
-For networking courses, practical training and career-oriented learning resources, visit [NetworkersChamp](https://networkerschamp.com/).
+For networking courses, practical training and career-oriented learning resources, visit [NetworkersChamp](https://networkerschamp.com/ccna-training-in-bangalore/).
 
 ## Website
 
